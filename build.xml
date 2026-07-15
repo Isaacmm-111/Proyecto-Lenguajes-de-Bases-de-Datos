@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Proyecto generado para Apache NetBeans. Al abrir este proyecto en
+     NetBeans, el IDE regenerara automaticamente nbproject/build-impl.xml. -->
+<project name="Super24HorasApp" default="default" basedir=".">
+    <description>Builds, tests, and runs the project Super24HorasApp.</description>
+    <import file="nbproject/build-impl.xml"/>
+</project>
